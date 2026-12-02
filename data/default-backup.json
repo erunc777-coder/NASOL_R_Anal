@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-02T15:37:59.714Z",
+  "exportedAt": "2026-12-02T16:04:55.719Z",
   "seasons": [
     {
       "id": "season-34",
@@ -16,8 +16,8 @@
           "gender": "male",
           "nodeColor": "#0ea5e9",
           "position": {
-            "x": 697.278578388212,
-            "y": 160.68217006517295
+            "x": 693.2919425520204,
+            "y": 143.75346041595768
           },
           "active": true,
           "sortOrder": 0,
@@ -30,8 +30,8 @@
           "gender": "male",
           "nodeColor": "#0ea5e9",
           "position": {
-            "x": 481.5012289258349,
-            "y": 304.23872191713167
+            "x": 491.8605407273674,
+            "y": 299.7990168593321
           },
           "active": true,
           "sortOrder": 1,
@@ -44,8 +44,8 @@
           "gender": "male",
           "nodeColor": "#0ea5e9",
           "position": {
-            "x": 629.0710528860368,
-            "y": 371.6416701672425
+            "x": 626.0773162055277,
+            "y": 375.94298236197614
           },
           "active": true,
           "sortOrder": 2,
@@ -58,8 +58,8 @@
           "gender": "male",
           "nodeColor": "#0ea5e9",
           "position": {
-            "x": 382.543104490081,
-            "y": 230.3565878576346
+            "x": 407.3782384334273,
+            "y": 226.16127889151292
           },
           "active": true,
           "sortOrder": 3,
@@ -72,8 +72,8 @@
           "gender": "male",
           "nodeColor": "#0ea5e9",
           "position": {
-            "x": 563.4230778479501,
-            "y": 476.19206327767887
+            "x": 586.0730428237997,
+            "y": 483.5149793175807
           },
           "active": true,
           "sortOrder": 4,
@@ -86,8 +86,8 @@
           "gender": "male",
           "nodeColor": "#0ea5e9",
           "position": {
-            "x": 590.7139392176393,
-            "y": 127.95303305488585
+            "x": 572.0069739114535,
+            "y": 118.54350627519338
           },
           "active": true,
           "sortOrder": 5,
@@ -100,8 +100,8 @@
           "gender": "female",
           "nodeColor": "#f43f8b",
           "position": {
-            "x": 710.9990764263057,
-            "y": 314.6135482016662
+            "x": 704.897980537863,
+            "y": 296.1291316599963
           },
           "active": true,
           "sortOrder": 6,
@@ -114,8 +114,8 @@
           "gender": "female",
           "nodeColor": "#f43f8b",
           "position": {
-            "x": 435.7904885969352,
-            "y": 487.2311146096765
+            "x": 452.95894841692063,
+            "y": 496.00160230037017
           },
           "active": true,
           "sortOrder": 7,
@@ -128,8 +128,8 @@
           "gender": "female",
           "nodeColor": "#f43f8b",
           "position": {
-            "x": 612.132477886875,
-            "y": 253.06651466572893
+            "x": 626.3208073221813,
+            "y": 240.62367133130084
           },
           "active": true,
           "sortOrder": 8,
@@ -142,8 +142,8 @@
           "gender": "female",
           "nodeColor": "#f43f8b",
           "position": {
-            "x": 278.07122512614654,
-            "y": 196.10366603053984
+            "x": 279.4552365407878,
+            "y": 178.4411503393443
           },
           "active": true,
           "sortOrder": 9,
@@ -156,8 +156,8 @@
           "gender": "female",
           "nodeColor": "#f43f8b",
           "position": {
-            "x": 481.81329075728905,
-            "y": 156.73750197228526
+            "x": 495.9696940588097,
+            "y": 174.9402261574008
           },
           "active": true,
           "sortOrder": 10,
@@ -170,8 +170,8 @@
           "gender": "female",
           "nodeColor": "#f43f8b",
           "position": {
-            "x": 385.052492804905,
-            "y": 362.82677644275554
+            "x": 384.0987290008645,
+            "y": 357.67142066029095
           },
           "active": true,
           "sortOrder": 11,
@@ -180,7 +180,7 @@
       ],
       "selectionTypes": [
         {
-          "id": "season34-type-mx6aibi4-whz1jk",
+          "id": "season34-type-mx6artlh-e9x4al",
           "seasonNo": 34,
           "name": "첫인상",
           "defaultScore": 1,
@@ -191,7 +191,7 @@
           "isFinalSelection": false
         },
         {
-          "id": "season34-type-mx6aibi4-6ocy4v",
+          "id": "season34-type-mx6artlh-bihz0q",
           "seasonNo": 34,
           "name": "여자선택",
           "defaultScore": 2,
@@ -202,7 +202,7 @@
           "isFinalSelection": false
         },
         {
-          "id": "season34-type-mx6aibi4-3uy4ti",
+          "id": "season34-type-mx6artlh-pl8yeo",
           "seasonNo": 34,
           "name": "남자마음",
           "defaultScore": 1,
@@ -213,7 +213,7 @@
           "isFinalSelection": false
         },
         {
-          "id": "season34-type-mx6aibi4-wv856t",
+          "id": "season34-type-mx6artlh-p7s079",
           "seasonNo": 34,
           "name": "남자선택",
           "defaultScore": 2,
@@ -224,7 +224,7 @@
           "isFinalSelection": false
         },
         {
-          "id": "season34-type-mx6aibi4-wweohx",
+          "id": "season34-type-mx6artlh-n639v3",
           "seasonNo": 34,
           "name": "랜덤",
           "defaultScore": 0,
@@ -235,7 +235,7 @@
           "isFinalSelection": false
         },
         {
-          "id": "season34-type-mx6aibi4-npw3ws",
+          "id": "season34-type-mx6artlh-c32xyd",
           "seasonNo": 34,
           "name": "슈퍼데이트(남)",
           "defaultScore": 3,
@@ -246,7 +246,7 @@
           "isFinalSelection": false
         },
         {
-          "id": "season34-type-mx6aibi4-th3vaw",
+          "id": "season34-type-mx6artlh-y28mfn",
           "seasonNo": 34,
           "name": "슈퍼데이트(녀)",
           "defaultScore": 3,
@@ -257,7 +257,7 @@
           "isFinalSelection": false
         },
         {
-          "id": "season34-type-mx6aibi4-w6u5sn",
+          "id": "season34-type-mx6artlh-gq7728",
           "seasonNo": 34,
           "name": "슈퍼데이트x2",
           "defaultScore": 3,
@@ -270,1020 +270,1020 @@
       ],
       "selections": [
         {
-          "id": "import-1-2-1-mx6aibi4-9v50ue",
+          "id": "import-1-2-1-mx6artlh-jdv8qt",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-영수",
           "toParticipantId": "season34-순자",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-1-4-1-mx6aibi4-vav32b",
+          "id": "import-1-4-1-mx6artlh-38r27w",
           "seasonNo": 34,
           "day": 2,
           "order": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영수",
           "toParticipantId": "season34-순자",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-1-5-1-mx6aibi4-7ggzf0",
+          "id": "import-1-5-1-mx6artlh-sqv16k",
           "seasonNo": 34,
           "day": 3,
           "order": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-wv856t",
+          "selectionTypeId": "season34-type-mx6artlh-p7s079",
           "fromParticipantId": "season34-영수",
           "toParticipantId": "season34-순자",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-1-7-1-mx6aibi4-tg6g8n",
+          "id": "import-1-7-1-mx6artlh-fp6vff",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-영수",
           "toParticipantId": "season34-영숙",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-1-8-1-mx6aibi4-tiykgq",
+          "id": "import-1-8-1-mx6artlh-1b2gks",
           "seasonNo": 34,
           "day": 4,
           "order": 7,
-          "selectionTypeId": "season34-type-mx6aibi4-npw3ws",
+          "selectionTypeId": "season34-type-mx6artlh-c32xyd",
           "fromParticipantId": "season34-영수",
           "toParticipantId": "season34-옥순",
           "score": 3,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-1-10-1-mx6aibi4-rrtixd",
+          "id": "import-1-10-1-mx6artlh-7rhmwu",
           "seasonNo": 34,
           "day": 4,
           "order": 9,
-          "selectionTypeId": "season34-type-mx6aibi4-w6u5sn",
+          "selectionTypeId": "season34-type-mx6artlh-gq7728",
           "fromParticipantId": "season34-영수",
           "toParticipantId": "season34-옥순",
           "score": 3,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-1-12-1-mx6aibi4-ey8u0e",
+          "id": "import-1-12-1-mx6artlh-alt7wk",
           "seasonNo": 34,
           "day": 5,
           "order": 11,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영수",
           "toParticipantId": "season34-옥순",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-2-2-1-mx6aibi4-kqap92",
+          "id": "import-2-2-1-mx6artlh-yeo3no",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-영호",
           "toParticipantId": "season34-현숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-2-4-1-mx6aibi4-usibyu",
+          "id": "import-2-4-1-mx6artlh-nq4gyz",
           "seasonNo": 34,
           "day": 2,
           "order": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영호",
           "toParticipantId": "season34-현숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-2-5-1-mx6aibi4-909vll",
+          "id": "import-2-5-1-mx6artlh-yubd1n",
           "seasonNo": 34,
           "day": 3,
           "order": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-wv856t",
+          "selectionTypeId": "season34-type-mx6artlh-p7s079",
           "fromParticipantId": "season34-영호",
           "toParticipantId": "season34-현숙",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-2-7-1-mx6aibi4-r3ay1i",
+          "id": "import-2-7-1-mx6artlh-osqfjq",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-영호",
           "toParticipantId": "season34-순자",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-2-12-1-mx6aibi4-i41g97",
+          "id": "import-2-12-1-mx6artlh-l2x8i5",
           "seasonNo": 34,
           "day": 5,
           "order": 11,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영호",
           "toParticipantId": "season34-현숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-3-2-1-mx6aibi4-osuhvd",
+          "id": "import-3-2-1-mx6artlh-2w8eoa",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-영식",
           "toParticipantId": "season34-순자",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-3-4-1-mx6aibi4-xm9cyf",
+          "id": "import-3-4-1-mx6artlh-cpfkyn",
           "seasonNo": 34,
           "day": 2,
           "order": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영식",
           "toParticipantId": "season34-순자",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-3-5-1-mx6aibi4-4mz210",
+          "id": "import-3-5-1-mx6artlh-cbdrwm",
           "seasonNo": 34,
           "day": 3,
           "order": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-wv856t",
+          "selectionTypeId": "season34-type-mx6artlh-p7s079",
           "fromParticipantId": "season34-영식",
           "toParticipantId": "season34-순자",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-3-7-1-mx6aibi4-rq6eit",
+          "id": "import-3-7-1-mx6artlh-4cvbm5",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-영식",
           "toParticipantId": "season34-현숙",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-3-8-1-mx6aibi4-cwg49o",
+          "id": "import-3-8-1-mx6artlh-r7qtie",
           "seasonNo": 34,
           "day": 4,
           "order": 7,
-          "selectionTypeId": "season34-type-mx6aibi4-npw3ws",
+          "selectionTypeId": "season34-type-mx6artlh-c32xyd",
           "fromParticipantId": "season34-영식",
           "toParticipantId": "season34-영숙",
           "score": 3,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-3-12-1-mx6aibi4-n5e1ob",
+          "id": "import-3-12-1-mx6artlh-0u2iav",
           "seasonNo": 34,
           "day": 5,
           "order": 11,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영식",
           "toParticipantId": "season34-영숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-4-2-1-mx6aibi4-65z9v1",
+          "id": "import-4-2-1-mx6artlh-96bp90",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-영철",
           "toParticipantId": "season34-현숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-4-4-1-mx6aibi4-peaa5p",
+          "id": "import-4-4-1-mx6artlh-zjhf48",
           "seasonNo": 34,
           "day": 2,
           "order": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영철",
           "toParticipantId": "season34-현숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-4-5-1-mx6aibi4-4h2b1l",
+          "id": "import-4-5-1-mx6artlh-qu5n09",
           "seasonNo": 34,
           "day": 3,
           "order": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-wv856t",
+          "selectionTypeId": "season34-type-mx6artlh-p7s079",
           "fromParticipantId": "season34-영철",
           "toParticipantId": "season34-현숙",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-4-7-1-mx6aibi4-t8vyq4",
+          "id": "import-4-7-1-mx6artlh-ym6y4z",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-영철",
           "toParticipantId": "season34-정숙",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-4-12-1-mx6aibi4-r2jfjj",
+          "id": "import-4-12-1-mx6artlh-gg2nqf",
           "seasonNo": 34,
           "day": 5,
           "order": 11,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-영철",
           "toParticipantId": "season34-영자",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-5-2-1-mx6aibi4-hkqcxa",
+          "id": "import-5-2-1-mx6artlh-pmttcy",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-광수",
           "toParticipantId": "season34-순자",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-5-4-1-mx6aibi4-vz5amt",
+          "id": "import-5-4-1-mx6artlh-bprscz",
           "seasonNo": 34,
           "day": 2,
           "order": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-광수",
           "toParticipantId": "season34-순자",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-5-5-1-mx6aibi4-ozrrqu",
+          "id": "import-5-5-1-mx6artlh-sj484h",
           "seasonNo": 34,
           "day": 3,
           "order": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-wv856t",
+          "selectionTypeId": "season34-type-mx6artlh-p7s079",
           "fromParticipantId": "season34-광수",
           "toParticipantId": "season34-옥순",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-5-7-1-mx6aibi4-ylh6ug",
+          "id": "import-5-7-1-mx6artlh-otkz6u",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-광수",
           "toParticipantId": "season34-옥순",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-5-12-1-mx6aibi4-mmtipq",
+          "id": "import-5-12-1-mx6artlh-qcixu3",
           "seasonNo": 34,
           "day": 5,
           "order": 11,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-광수",
           "toParticipantId": "season34-정숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-6-2-1-mx6aibi4-7jv6vt",
+          "id": "import-6-2-1-mx6artlh-hsfdb3",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-상철",
           "toParticipantId": "season34-현숙",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-6-4-1-mx6aibi4-hejaa1",
+          "id": "import-6-4-1-mx6artlh-0pu7zi",
           "seasonNo": 34,
           "day": 2,
           "order": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-상철",
           "toParticipantId": "season34-옥순",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-6-5-1-mx6aibi4-qg1ivm",
+          "id": "import-6-5-1-mx6artlh-lppntg",
           "seasonNo": 34,
           "day": 3,
           "order": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-wv856t",
+          "selectionTypeId": "season34-type-mx6artlh-p7s079",
           "fromParticipantId": "season34-상철",
           "toParticipantId": "season34-정숙",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-6-7-1-mx6aibi4-1ltmmd",
+          "id": "import-6-7-1-mx6artlh-orbg4f",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-상철",
           "toParticipantId": "season34-영자",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-6-12-1-mx6aibi4-3lopvm",
+          "id": "import-6-12-1-mx6artlh-r0nb08",
           "seasonNo": 34,
           "day": 5,
           "order": 11,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "fromParticipantId": "season34-상철",
           "toParticipantId": "season34-옥순",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-7-2-1-mx6aibi4-jy0uuj",
+          "id": "import-7-2-1-mx6artlh-9v26m2",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-영숙",
           "toParticipantId": "season34-영호",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.485Z"
         },
         {
-          "id": "import-7-3-1-mx6aibi4-0v4cyu",
+          "id": "import-7-3-1-mx6artli-ow83uv",
           "seasonNo": 34,
           "day": 2,
           "order": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-영숙",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-7-6-1-mx6aibi4-xhkpgz",
+          "id": "import-7-6-1-mx6artli-i438mi",
           "seasonNo": 34,
           "day": 3,
           "order": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-영숙",
           "toParticipantId": "season34-영식",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-7-7-1-mx6aibi4-i5mb2v",
+          "id": "import-7-7-1-mx6artli-pzj7ql",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-영숙",
           "toParticipantId": "season34-영수",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-7-9-1-mx6aibi4-be1yz4",
+          "id": "import-7-9-1-mx6artli-zepjlw",
           "seasonNo": 34,
           "day": 4,
           "order": 8,
-          "selectionTypeId": "season34-type-mx6aibi4-th3vaw",
+          "selectionTypeId": "season34-type-mx6artlh-y28mfn",
           "fromParticipantId": "season34-영숙",
           "toParticipantId": "season34-영식",
           "score": 3,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-7-10-1-mx6aibi4-dtttf4",
+          "id": "import-7-10-1-mx6artli-hevp3n",
           "seasonNo": 34,
           "day": 4,
           "order": 9,
-          "selectionTypeId": "season34-type-mx6aibi4-w6u5sn",
+          "selectionTypeId": "season34-type-mx6artlh-gq7728",
           "fromParticipantId": "season34-영숙",
-          "toParticipantId": "season34-영호",
+          "toParticipantId": "season34-영철",
           "score": 3,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-7-11-1-mx6aibi4-4ntbjp",
+          "id": "import-7-11-1-mx6artli-5v3afp",
           "seasonNo": 34,
           "day": 5,
           "order": 10,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-영숙",
           "toParticipantId": "season34-영식",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-8-2-1-mx6aibi4-2uyw2n",
+          "id": "import-8-2-1-mx6artli-2gbgen",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-정숙",
           "toParticipantId": "season34-영호",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-8-3-1-mx6aibi4-ofadk7",
+          "id": "import-8-3-1-mx6artli-vzazot",
           "seasonNo": 34,
           "day": 2,
           "order": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-정숙",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-8-6-1-mx6aibi4-fo0g31",
+          "id": "import-8-6-1-mx6artli-9m827v",
           "seasonNo": 34,
           "day": 3,
           "order": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-정숙",
           "toParticipantId": "season34-광수",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-8-7-1-mx6aibi4-89qrdl",
+          "id": "import-8-7-1-mx6artli-es9f78",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-정숙",
           "toParticipantId": "season34-영철",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-8-11-1-mx6aibi4-0qdvfh",
+          "id": "import-8-11-1-mx6artli-jl7jvc",
           "seasonNo": 34,
           "day": 5,
           "order": 10,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-정숙",
           "toParticipantId": "season34-광수",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-9-2-1-mx6aibi4-3g4fr9",
+          "id": "import-9-2-1-mx6artli-12e9h9",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-순자",
           "toParticipantId": "season34-영호",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-9-3-1-mx6aibi4-w351ra",
+          "id": "import-9-3-1-mx6artli-6z1pwa",
           "seasonNo": 34,
           "day": 2,
           "order": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-순자",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-9-6-1-mx6aibi4-ee4o0v",
+          "id": "import-9-6-1-mx6artli-zyqxsp",
           "seasonNo": 34,
           "day": 3,
           "order": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-순자",
           "toParticipantId": "season34-상철",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-9-7-1-mx6aibi4-skbi1p",
+          "id": "import-9-7-1-mx6artli-4zrqu3",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-순자",
           "toParticipantId": "season34-영호",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-9-11-1-mx6aibi4-mm9yzr",
+          "id": "import-9-11-1-mx6artli-q571ti",
           "seasonNo": 34,
           "day": 5,
           "order": 10,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-순자",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-10-2-1-mx6aibi4-g8t1qa",
+          "id": "import-10-2-1-mx6artli-sdhqs8",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-영자",
           "toParticipantId": "season34-영철",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-10-3-1-mx6aibi4-3xal5q",
+          "id": "import-10-3-1-mx6artli-tp6pxm",
           "seasonNo": 34,
           "day": 2,
           "order": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-영자",
           "toParticipantId": "season34-영철",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-10-6-1-mx6aibi4-6jybl7",
+          "id": "import-10-6-1-mx6artli-oqtj9g",
           "seasonNo": 34,
           "day": 3,
           "order": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-영자",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-10-7-1-mx6aibi4-79pfrj",
+          "id": "import-10-7-1-mx6artli-zrqh5m",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-영자",
           "toParticipantId": "season34-상철",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.132Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-10-11-1-mx6aibi5-h26tsd",
+          "id": "import-10-11-1-mx6artli-ofvcd9",
           "seasonNo": 34,
           "day": 5,
           "order": 10,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-영자",
           "toParticipantId": "season34-영철",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-11-2-1-mx6aibi5-97daog",
+          "id": "import-11-2-1-mx6artli-vk09mp",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-옥순",
           "toParticipantId": "season34-상철",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-11-3-1-mx6aibi5-remyky",
+          "id": "import-11-3-1-mx6artli-07r135",
           "seasonNo": 34,
           "day": 2,
           "order": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-옥순",
           "toParticipantId": "season34-상철",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-11-6-1-mx6aibi5-yoxqmy",
+          "id": "import-11-6-1-mx6artli-m4lz8f",
           "seasonNo": 34,
           "day": 3,
           "order": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-옥순",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-11-7-1-mx6aibi5-9t5lgt",
+          "id": "import-11-7-1-mx6artli-sx0ho0",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-옥순",
           "toParticipantId": "season34-광수",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-11-11-1-mx6aibi5-hhnbpz",
+          "id": "import-11-11-1-mx6artli-5o9q0z",
           "seasonNo": 34,
           "day": 5,
           "order": 10,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-옥순",
           "toParticipantId": "season34-영철",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-12-2-1-mx6aibi5-ynxz9d",
+          "id": "import-12-2-1-mx6artli-aenb92",
           "seasonNo": 34,
           "day": 1,
           "order": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "fromParticipantId": "season34-현숙",
           "toParticipantId": "season34-영수",
           "score": 1,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-12-3-1-mx6aibi5-q3dprn",
+          "id": "import-12-3-1-mx6artli-v94hw4",
           "seasonNo": 34,
           "day": 2,
           "order": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-현숙",
           "toParticipantId": "season34-영철",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-12-6-1-mx6aibi5-jf9xta",
+          "id": "import-12-6-1-mx6artli-6o17bc",
           "seasonNo": 34,
           "day": 3,
           "order": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-현숙",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-12-7-1-mx6aibi5-mc2l0c",
+          "id": "import-12-7-1-mx6artli-n5pul4",
           "seasonNo": 34,
           "day": 4,
           "order": 6,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "fromParticipantId": "season34-현숙",
           "toParticipantId": "season34-영식",
           "score": 0,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-12-9-1-mx6aibi5-s6ff0l",
+          "id": "import-12-9-1-mx6artli-qetjvt",
           "seasonNo": 34,
           "day": 4,
           "order": 8,
-          "selectionTypeId": "season34-type-mx6aibi4-th3vaw",
+          "selectionTypeId": "season34-type-mx6artlh-y28mfn",
           "fromParticipantId": "season34-현숙",
           "toParticipantId": "season34-영호",
           "score": 3,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         },
         {
-          "id": "import-12-11-1-mx6aibi5-scbf5k",
+          "id": "import-12-11-1-mx6artli-fw42mp",
           "seasonNo": 34,
           "day": 5,
           "order": 10,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "fromParticipantId": "season34-현숙",
           "toParticipantId": "season34-영호",
           "score": 2,
           "actualDate": true,
           "status": "confirmed",
           "note": "",
-          "createdAt": "2026-12-02T15:37:55.133Z"
+          "createdAt": "2026-12-02T15:45:18.486Z"
         }
       ],
       "finalCouples": [],
       "sources": [],
       "broadcastFinalCouples": [],
       "postShowRelationships": [],
-      "updatedAt": "2026-12-02T15:37:55.132Z",
+      "updatedAt": "2026-12-02T15:46:52.840Z",
       "inputColumns": [
         {
-          "key": "1-season34-type-mx6aibi4-whz1jk-1-true-0",
+          "key": "1-season34-type-mx6artlh-e9x4al-1-true-0",
           "day": 1,
-          "selectionTypeId": "season34-type-mx6aibi4-whz1jk",
+          "selectionTypeId": "season34-type-mx6artlh-e9x4al",
           "score": 1,
           "actualDate": true,
           "order": 1
         },
         {
-          "key": "2-season34-type-mx6aibi4-6ocy4v-2-true-1",
+          "key": "2-season34-type-mx6artlh-bihz0q-2-true-1",
           "day": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "score": 2,
           "actualDate": true,
           "order": 2
         },
         {
-          "key": "2-season34-type-mx6aibi4-3uy4ti-1-true-2",
+          "key": "2-season34-type-mx6artlh-pl8yeo-1-true-2",
           "day": 2,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "score": 1,
           "actualDate": true,
           "order": 3
         },
         {
-          "key": "3-season34-type-mx6aibi4-wv856t-2-true-3",
+          "key": "3-season34-type-mx6artlh-p7s079-2-true-3",
           "day": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-wv856t",
+          "selectionTypeId": "season34-type-mx6artlh-p7s079",
           "score": 2,
           "actualDate": true,
           "order": 4
         },
         {
-          "key": "3-season34-type-mx6aibi4-6ocy4v-2-true-4",
+          "key": "3-season34-type-mx6artlh-bihz0q-2-true-4",
           "day": 3,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "score": 2,
           "actualDate": true,
           "order": 5
         },
         {
-          "key": "4-season34-type-mx6aibi4-wweohx-0-true-5",
+          "key": "4-season34-type-mx6artlh-n639v3-0-true-5",
           "day": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-wweohx",
+          "selectionTypeId": "season34-type-mx6artlh-n639v3",
           "score": 0,
           "actualDate": true,
           "order": 6
         },
         {
-          "key": "4-season34-type-mx6aibi4-npw3ws-3-true-6",
+          "key": "4-season34-type-mx6artlh-c32xyd-3-true-6",
           "day": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-npw3ws",
+          "selectionTypeId": "season34-type-mx6artlh-c32xyd",
           "score": 3,
           "actualDate": true,
           "order": 7
         },
         {
-          "key": "4-season34-type-mx6aibi4-th3vaw-3-true-7",
+          "key": "4-season34-type-mx6artlh-y28mfn-3-true-7",
           "day": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-th3vaw",
+          "selectionTypeId": "season34-type-mx6artlh-y28mfn",
           "score": 3,
           "actualDate": true,
           "order": 8
         },
         {
-          "key": "4-season34-type-mx6aibi4-w6u5sn-3-true-8",
+          "key": "4-season34-type-mx6artlh-gq7728-3-true-8",
           "day": 4,
-          "selectionTypeId": "season34-type-mx6aibi4-w6u5sn",
+          "selectionTypeId": "season34-type-mx6artlh-gq7728",
           "score": 3,
           "actualDate": true,
           "order": 9
         },
         {
-          "key": "5-season34-type-mx6aibi4-6ocy4v-2-true-9",
+          "key": "5-season34-type-mx6artlh-bihz0q-2-true-9",
           "day": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-6ocy4v",
+          "selectionTypeId": "season34-type-mx6artlh-bihz0q",
           "score": 2,
           "actualDate": true,
           "order": 10
         },
         {
-          "key": "5-season34-type-mx6aibi4-3uy4ti-1-true-10",
+          "key": "5-season34-type-mx6artlh-pl8yeo-1-true-10",
           "day": 5,
-          "selectionTypeId": "season34-type-mx6aibi4-3uy4ti",
+          "selectionTypeId": "season34-type-mx6artlh-pl8yeo",
           "score": 1,
           "actualDate": true,
           "order": 11
